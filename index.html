@@ -25,6 +25,10 @@
   <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1455270336587223&ev=PageView&noscript=1"></noscript>
   <!-- End Meta Pixel Code -->
 
+  <!-- Hero background preload -->
+  <link rel="preload" as="image" href="images/hero-pancakes-mobile.webp" type="image/webp" media="(max-width: 1023px)">
+  <link rel="preload" as="image" href="images/hero-pancakes.webp" type="image/webp" media="(min-width: 1024px)">
+
   <!-- Google Fonts: Outfit -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
@@ -68,6 +72,26 @@
       border-color: rgba(242, 177, 52, 0.5);
     }
     
+    /* Hero with breakfast photo background */
+    .hero-bg {
+      background-color: #1E4D2B;
+      background-image:
+        linear-gradient(180deg, rgba(20, 52, 29, 0.82) 0%, rgba(30, 77, 43, 0.78) 45%, rgba(20, 52, 29, 0.86) 100%),
+        url('images/hero-pancakes-mobile.webp');
+      background-size: cover;
+      background-position: center 40%;
+      background-repeat: no-repeat;
+    }
+    @media (min-width: 1024px) {
+      .hero-bg {
+        background-image:
+          linear-gradient(90deg, rgba(20, 52, 29, 0.90) 0%, rgba(30, 77, 43, 0.78) 45%, rgba(30, 77, 43, 0.35) 68%, rgba(30, 77, 43, 0.20) 100%),
+          url('images/hero-pancakes.webp');
+        background-position: center 45%;
+      }
+    }
+    .hero-bg h1, .hero-bg p { text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35); }
+
     /* Mesh Gradient Hero */
     .mesh-bg {
       background-color: #1E4D2B;
@@ -195,7 +219,7 @@ hot("account","7189febb-99f5-33cc-9dd5-a9acc73f25bb");
 
   <main>
     <!-- HERO SECTION -->
-    <section class="mesh-bg text-white py-16 sm:py-24 px-4 sm:px-6 relative overflow-hidden">
+    <section class="hero-bg text-white py-12 sm:py-24 px-4 sm:px-6 relative overflow-hidden">
       <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
           <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-1.5 rounded-full text-brand-yellow text-xs sm:text-sm font-medium border border-white/10">
@@ -213,18 +237,10 @@ hot("account","7189febb-99f5-33cc-9dd5-a9acc73f25bb");
               Get all 30 recipes - €6.99
             </a>
           </div>
-          <p class="text-xs text-neutral-300">Instant PDF download • Access immediately on any device</p>
+          <p class="text-xs text-neutral-200">Instant PDF download • Access immediately on any device</p>
         </div>
         <div class="lg:col-span-5 flex justify-center">
-          <div class="relative w-full max-w-sm rounded-2xl overflow-hidden shadow-2xl border-4 border-white/20">
-            <img src="https://images.unsplash.com/photo-1654923064926-be7e64267a31?ixid=M3w5NzI2ODZ8MHwxfHNlYXJjaHwxfHxicmVha2Zhc3QlMjBib3dsfGVufDB8MHx8fDE3OTU3ODczMTd8MA&amp;ixlib=rb-4.1.0&amp;w=800&amp;h=600&amp;fit=crop&amp;q=80" alt="High protein breakfast bowl" class="w-full h-auto object-cover transform hover:scale-105 transition duration-500" data-unsplash-photographer="Eiliv Aceron" data-unsplash-photographer-url="https://unsplash.com/@shootdelicious?utm_source=hotmart_pages&amp;utm_medium=referral">
-            <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-6">
-              <div class="text-white">
-                <span class="bg-brand-yellow text-brand-dark text-xs font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Digital E-Book</span>
-                <p class="font-bold text-lg mt-1">30 High-Protein Recipes</p>
-              </div>
-            </div>
-          </div>
+          <img src="images/ebook-mockup.webp" width="640" height="665" alt="30 High-Protein Breakfasts e-book shown as a book, on a tablet and on a phone" class="w-full max-w-[280px] sm:max-w-sm h-auto rounded-2xl shadow-2xl">
         </div>
       </div>
     </section>
